@@ -63,3 +63,12 @@ node app.js
 ```
 
 Sunucu varsayılan olarak http://localhost:3000 adresinde çalışır.
+
+## 4. Ekran Görüntüleri
+
+![GET tasks](GET tasks.png)
+![GET tasks by id](GET tasks:id.png)
+![POST tasks](POST tasks.png)
+![PUT tasks](PUT tasks.png)
+![DELETE tasks](DELETE tasks.png)
+
